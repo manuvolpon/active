@@ -1,0 +1,245 @@
+<!DOCTYPE HTML>
+<!--
+	Aesthetic by freehtml5.co
+	Twitter: http://twitter.com/fh5co
+	URL: http://freehtml5.co
+-->
+<html>
+	<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Beryllium &mdash; Free Website Template, Free HTML5 Template by FreeHTML5.co</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Free HTML5 Website Template by FreeHTML5.co" />
+	<meta name="keywords" content="free website templates, free html5, free template, free bootstrap, free website template, html5, css3, mobile first, responsive" />
+	<meta name="author" content="FreeHTML5.co" />
+
+	<!-- Facebook and Twitter integration -->
+	<meta property="og:title" content=""/>
+	<meta property="og:image" content=""/>
+	<meta property="og:url" content=""/>
+	<meta property="og:site_name" content=""/>
+	<meta property="og:description" content=""/>
+	<meta name="twitter:title" content="" />
+	<meta name="twitter:image" content="" />
+	<meta name="twitter:url" content="" />
+	<meta name="twitter:card" content="" />
+
+	<link href="https://fonts.googleapis.com/css?family=Merriweather:300,400|Montserrat:400,700" rel="stylesheet">
+
+	<!-- Animate.css -->
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/animate.css') }}">
+	<!-- Icomoon Icon Fonts -->
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/icomoon.css') }}">
+	<!-- Themify Icons -->
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/themify-icons.css') }}">
+	<!-- Bootstrap -->
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/bootstrap.css') }}">
+
+	<!-- Owl Carousel -->
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/owl.carousel.min.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/owl.theme.default.min.css') }}">
+
+	<!-- Theme style -->
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+	<!-- Modernizr JS -->
+	<script src="{{ url_for('static', filename='js/modernizr-2.6.2.min.js') }}"></script>
+	<!-- FOR IE9 below -->
+	<!--[if lt IE 9]>
+	<script src="{{ url_for('static', filename='js/respond.min.js') }}"></script>
+	<![endif]-->
+
+	</head>
+	<body>
+
+	<div class="fh5co-loader"></div>
+
+	<div id="page">
+
+		<nav class="fh5co-nav" role="navigation">
+			<div class="fh5co-container">
+				<div class="row">
+					<div class="col-sm-2 col-xs-12">
+						<div id="fh5co-logo"><a href="/">Beryllium</a></div>
+					</div>
+					<div class="col-xs-10 text-right menu-1">
+						<ul>
+							<li><a href="/">Início</a></li>
+							<li><a href="/sobre">Sobre</a></li>
+							<li class="has-dropdown">
+								<a href="/servico">Serviços</a>
+								<ul class="dropdown">
+									<li><a href="#">Web Design</a></li>
+									<li><a href="#">eCommerce</a></li>
+									<li><a href="#">Branding</a></li>
+									<li><a href="#">API</a></li>
+								</ul>
+							</li>
+							<li class="has-dropdown">
+								<a href="#">Tecnologias</a>
+								<ul class="dropdown">
+									<li><a href="#">HTML5</a></li>
+									<li><a href="#">CSS3</a></li>
+									<li><a href="#">Sass</a></li>
+									<li><a href="#">jQuery</a></li>
+								</ul>
+							</li>
+							<li><a href="/portfolio">Portfólio</a></li>
+							<li class="Beryllium"><a href="/contato">Contato</a></li>
+							<li><a href="/deslogar" class="text-danger">Sair ({{ session.get("usuario_nome") }})</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</nav>
+
+		<div class="fh5co-section">
+			<div class="fh5co-container">
+				<div class="row fh5co-heading">
+					<div class="col-md-7 text-left">
+						<h2>Contato</h2>
+						<p>Entre em contato, caso tenha alguma dúdiva ou quer realizar algum projeto</p>
+					</div>
+					<div class="col-md-3 col-md-push-2 text-center">
+						<p class="mt-md"><a href="#" class="btn btn-special btn-block"> Entre em contato</a></p>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-md-6">
+						<form action="/contato/enviar" method="POST">
+							<div class="form-group">
+								<label for="nome">Nome</label>
+								<input type="text" class="form-control" id="nome" name="nome" required>
+							</div>
+							<div class="form-group">
+								<label for="email">Email</label>
+								<input type="email" class="form-control" id="email" name="email" required>
+							</div>
+							<div class="form-group">
+								<label for="assunto">Assunto</label>
+								<input type="text" class="form-control" id="assunto" name="assunto">
+							</div>
+							<div class="form-group">
+								<label for="mensagem">Mensagem</label>
+								<textarea name="mensagem" id="mensagem" cols="30" rows="10" class="form-control"></textarea>
+							</div>
+							<div class="form-group">
+								<input type="submit" class="btn btn-special" value="Enviar Mensagem">
+							</div>
+						</form>
+					</div>
+					<div class="col-md-5 col-md-push-1">
+						<div class="fh5co-contact-info">
+							<h3>Outros assuntos</h3>
+							<p>Novos projetos em breve</p>
+							<ul>
+								<li class="address">Rua Penapolis,202</li>
+								<li class="phone"><a href="tel://1234567890">12344567890</a></li>
+								<li class="email"><a href="#">manuela@gmail.com</a></li>
+								<li class="url"><a href="#">www.site.com</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+
+		<div id="map"></div>
+
+		<div class="fh5co-section gto-features">
+			<div class="fh5co-container">
+				<div class="row">
+					<div class="col-md-4">
+						<div class="feature-left">
+							<i class="ti-zip icon"></i>
+							<div class="copy">
+								<h3>Arquitetura</h3>
+								<p>Venha conhecer nossos projetos!</p>
+								<p><a href="#" class="fh5co-more"> Leia Mais</a></p>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="feature-left">
+							<i class="ti-hummer icon"></i>
+							<div class="copy">
+								<h3>Planos</h3>
+								<p>Venha conhecer nossos planos para planejar o seu projeto.</p>
+								<p><a href="#" class="fh5co-more">Leia Mais</a></p>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4">
+						<div class="feature-left">
+							<i class="ti-plug icon"></i>
+							<div class="copy">
+								<h3>Eventos</h3>
+								<p>Vai ter evento sobre a historia da arquitetura.</p>
+								<p><a href="#" class="fh5co-more">Leia Mais</a></p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<footer id="fh5co-footer" class="fh5co-section" role="contentinfo">
+			<div class="fh5co-container">
+				<div class="row row-pb-md">
+					<div class="col-md-4 fh5co-widget fh5co-footer-paragraph">
+						<h3>Beryllium</h3>
+						<p>Berryllium é um site de arquitetura moderna.</p>
+					</div>
+					<div class="col-md-4">
+						<div class="row">
+							<div class="col-md-6 fh5co-footer-link">
+								<h3>Links</h3>
+								<ul class="fh5co-list-link">
+								    <li><a href="/">Início</a></li>
+									<li><a href="/servico">Serviços</a></li>
+									<li><a href="/portfolio">Tecnoligia</a></li>
+									<li><a href="/contato">Contato</a></li>
+								</ul>
+							</div>
+							<div class="col-md-6 fh5co-footer-link">
+								<h3>Work</h3>
+								<ul class="fh5co-list-link">
+									<li><a href="#">Arena de Nova York</a></li>
+									<li><a href="#">Eagle Park</a></li>
+									<li><a href="#">Parque Nacional</a></li>
+									<li><a href="#">Parque de Manila</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4 fh5co-footer-subscribe">
+						<form class="form-inline">
+						  <div class="form-group">
+						    <label class="sr-only" for="footerEmail">Email address</label>
+						    <input type="email" class="form-control" id="footerEmail" placeholder="Email">
+						  </div>
+						  <button type="submit" class="btn btn-primary">Enviar</button>
+						</form>
+					</div>
+				</div>
+			</div>
+			<div class="fh5co-copyright">
+				<div class="fh5co-container">
+					<div class="row">
+						<div class="col-md-6 text-left">
+							<p><small>&copy; 2026 - Manuela Volpon </small></p>
+						</div>
+						<div class="col-md-6 text-right">
+							<p><small>Designed by <a href="http://freehtml5.co/" target="_blank">FreeHTML5.co</a> Demo Images: <a href="http://pixeden.com/" target="_blank">Pixeden</a> &amp; <a href="http://unsplash.com" target="_blank">Unsplash</a></small> </p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+
+	</div>
+	</body>
+</html>
